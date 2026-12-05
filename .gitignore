@@ -1,0 +1,28 @@
+data/raw/
+data/processed/
+dataset/
+datasets/
+
+# Exclude training data, but keep app test files
+data/processed_features/*
+!data/processed_features/X_test.npy
+!data/processed_features/y_test.npy
+
+# Include trained models
+models/*
+!models/*.keras
+
+# Generated results
+results/*
+!results/.gitkeep
+
+# Python and environment files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
