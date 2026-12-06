@@ -9,7 +9,7 @@ import tensorflow as tf
 # Project paths
 BASE_DIR = Path(__file__).resolve().parent
 
-MODEL_PATH = BASE_DIR / "models" / "best_cnn_lstm.keras"
+MODEL_PATH = BASE_DIR / "models" / "best_cnn_lstm.h5"
 X_TEST_PATH = BASE_DIR / "data" / "processed_features" / "X_test.npy"
 Y_TEST_PATH = BASE_DIR / "data" / "processed_features" / "y_test.npy"
 
